@@ -8,4 +8,4 @@ console.log(a, b);
 
 b = a;
 
-console.log(a, b);//some comment
+console.log(a, b);
